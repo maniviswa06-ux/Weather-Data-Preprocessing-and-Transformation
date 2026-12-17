@@ -1,5 +1,9 @@
 # Weather Data Preprocessing and Transformation
 
+![Python](https://img.shields.io/badge/Python-Technology-3776AB) ![Pandas](https://img.shields.io/badge/Pandas-Technology-3776AB) ![NumPy](https://img.shields.io/badge/NumPy-Technology-3776AB) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Technology-3776AB)
+
+**Project topics:** `python` · `pandas` · `numpy` · `scikit-learn` · `data-preprocessing` · `data-cleaning` · `feature-engineering` · `missing-values` · `one-hot-encoding` · `weather-data` · `jupyter-notebook`
+
 ## Project Overview
 
 This project demonstrates the complete data preprocessing and transformation workflow using Python, Pandas, and Scikit-learn.
@@ -100,7 +104,7 @@ Weather-Data-Preprocessing-and-Transformation/
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Weather-Data-Preprocessing-and-Transformation.git
+git clone https://github.com/maniviswa06-ux/Weather-Data-Preprocessing-and-Transformation.git
 ```
 
 ### Step 2: Navigate to the project folder
@@ -148,7 +152,7 @@ Make sure `environmental_data.csv` is available in the project directory.
 
 ## Author
 
-**Your Name**
+**Siva Subramanian A**
 
 GitHub: https://github.com/maniviswa06-ux
 
